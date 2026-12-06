@@ -1,0 +1,26 @@
+Sara Adel
+Junior Data Scientist | Cairo, Egypt
+sara.adel@example.com | +20 100 000 0000
+
+SUMMARY
+Computer science graduate who builds machine learning and NLP projects with Python.
+
+EXPERIENCE
+Data Science Intern - Fawry, Cairo (2025-07 to 2025-09)
+- Cleaned and analyzed 2 million payment transactions using Python, Pandas and SQL.
+- Built a customer churn model with Scikit-learn that reached 0.81 F1 on the test set.
+- Presented weekly findings to the product team using Power BI dashboards.
+
+PROJECTS
+Arabic Review Sentiment Classifier (Graduation project)
+- Fine-tuned a BERT model in PyTorch on 40,000 Arabic product reviews, reaching 88% accuracy.
+- Served the model as a REST API with FastAPI.
+
+Movie Recommender
+- Built a collaborative filtering recommender with Python and Scikit-learn.
+
+EDUCATION
+B.Sc. Computer Science - Cairo University (2021 to 2025)
+
+SKILLS
+Python, SQL, Pandas, Scikit-learn, PyTorch, BERT, FastAPI, Power BI, Git

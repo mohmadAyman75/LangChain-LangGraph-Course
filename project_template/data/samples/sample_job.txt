@@ -1,0 +1,26 @@
+Junior Data Scientist
+NileBasket - Cairo, Egypt (Hybrid)
+
+About the role
+We are looking for a Junior Data Scientist to join our Data & AI team and turn our order,
+search and customer data into models that improve the customer experience.
+
+Responsibilities
+- Clean, explore and analyze large datasets using Python and SQL.
+- Build and evaluate machine learning models for churn and demand forecasting.
+- Develop NLP solutions for Arabic and English customer reviews.
+- Design and analyze A/B tests.
+- Package models as APIs with the engineering team.
+
+Requirements (must have)
+- 0-2 years of experience in data science, including internships or projects.
+- Strong Python and SQL.
+- Hands-on experience with Pandas and Scikit-learn.
+- Experience with PyTorch or TensorFlow.
+- Practical NLP experience with transformer models such as BERT.
+- Experience running A/B tests.
+
+Nice to have
+- LLM applications with LangChain and vector databases.
+- Docker and FastAPI.
+- Apache Spark.

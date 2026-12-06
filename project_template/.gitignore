@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# Secrets: never commit them (.env.example IS committed)
+.env
+.env.*
+!.env.example
+
+# Data that must not go to GitHub
+data/raw/
+data/private/
+
+# Experiments and notebooks
+scratch/
+.ipynb_checkpoints/
+
+# Tools
+.pytest_cache/
+.vscode/
+.idea/
